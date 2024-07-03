@@ -35,4 +35,26 @@ Preferably from CC-list but with flexibility
 [TODO: add possibilities]
 
 # Schematicity:
-filled automatically
+filled automatically from conll
+
+# Horizontal Links: 
+filled automatically from conll
+
+# Vertical Links: 
+filled automatically from conll
+
+# Examples  
+
+# Acquisition Level
+CEFR-level associated to construction 
+
+aggiungere (A1, A2, B1, ecc.) – per ora è prematuro ma utile per il futuro 
+
+
+# References
+
+
+# Data collector
+
+# Notes
+da strutturare 
